@@ -13,6 +13,11 @@
 
 ## 2 本の論文の関係 / How the two papers relate
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/relationship_dark.svg">
+  <img alt="Spectral QT と STeLLAR の関係を表す図 / Diagram of how Spectral QT and STeLLAR relate" src="docs/relationship_light.svg" width="100%">
+</picture>
+
 ### 日本語
 
 2 本の論文は、同じ課題を扱う。信号処理や科学計算の処理では、1 つの作用素 $A$ の複数の冪 $A^\beta$ を使うことが多い。白色化には $A^{-1/2}$、標本生成には $A^{1/2}$、推定には $A^{-1}$ を使う。2 本の論文は、この課題について互いに補い合う問いに答えており、どちらももう一方を含まない。
