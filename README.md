@@ -14,8 +14,8 @@
 ## 2 本の論文の関係 / How the two papers relate
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/relationship_dark.svg">
-  <img alt="Spectral QT と STeLLAR の関係を表す図 / Diagram of how Spectral QT and STeLLAR relate" src="docs/relationship_light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/relationship_v2_dark.svg">
+  <img alt="Spectral QT と STeLLAR の関係を表す図 / Diagram of how Spectral QT and STeLLAR relate" src="docs/relationship_v2_light.svg" width="100%">
 </picture>
 
 ### 日本語
